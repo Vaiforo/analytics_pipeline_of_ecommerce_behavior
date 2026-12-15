@@ -1,2 +1,5 @@
 TASK.md
 PROGRESS.md
+.venv/
+venv/
+__pycache__/
